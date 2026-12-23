@@ -8,4 +8,9 @@ A sign-up form for a service that does not exist. It asks if you "face crazy and
 
 HTML and CSS only. The exercise was about layout, input types and the validation that the browser gives you for free. Nothing you type is sent anywhere, and nobody compares the two passwords.
 
+## What I practiced
+
+- Form layout and input types
+- Validation in the browser with no JavaScript
+
 Part of [The Odin Project](https://www.theodinproject.com/).
